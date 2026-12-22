@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpacker"
+dynamic = ["version"]
+description = "Use to copy files to a given path in a given form"
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["fpacker"]
+
+[tool.setuptools.dynamic]
+version = {attr = "fpacker.__version__"}
