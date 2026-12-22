@@ -1,0 +1,11 @@
+# Python 缓存和构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# 打包输出
+*.exe
+*.zip
